@@ -1,0 +1,11 @@
+﻿BOSQUE ENCANTADO - INFORME PARA GITHUB PAGES
+Fecha: 2026-12-07 15:29
+Fotografias confirmadas: 281 / 281
+Tamano JPG originales (solo fotos): 1151.63 MiB
+Tamano fotos ampliadas: 72.81 MiB
+Tamano miniaturas: 8.27 MiB
+Tamano sitio completo (incluye musica): 92.15 MiB
+Archivo mas grande: 10.87 MiB - C:\Users\Rafa\Documents\web galeria\Rossibel\Valst 15 A\PUBLICAR-GITHUB\musica.mp3
+Maximo por archivo (<100 MiB): True
+Sitio (<1 GiB): True
+Archivos originales sin modificaciones.
